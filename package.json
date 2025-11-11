@@ -1,6 +1,6 @@
 {
   "name": "@ak-699/hello-npm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "My first npm package",
   "homepage": "https://github.com/ak-699/hello-npm#readme",
   "bugs": {
